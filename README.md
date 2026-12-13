@@ -7,4 +7,3 @@ I am Navu, 17-year-old developer building high-performance infrastructure. Acade
 > [!NOTE]
 > Currently developing for **[Biolink](https://fear.rest)**
 
-<img width=400% src="./public/stack.png" alt="header"/>
