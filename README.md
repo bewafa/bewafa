@@ -5,5 +5,5 @@
 I code and design, sometimes it even works. Started my coding journey at 13 years old, and I've been fully self-taught and coding daily since 2023.
 
 > [!NOTE]
-> Currently developing for **[Biolink](https://fear.rest)**
+> Currently developing for **[Selfbot](https://selfbot.gg)**
 
