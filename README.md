@@ -18,10 +18,5 @@
   <a href="https://discord.com/users/1471142660780593192"><img src="https://img.shields.io/badge/discord-profile-0b0c14?style=for-the-badge&amp;logo=discord&amp;logoColor=d9b382" alt="Discord" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=bewafa&amp;label=profile%20views&amp;color=0b0c14&amp;style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/bewafa?label=followers&amp;style=for-the-badge&amp;color=0b0c14" alt="GitHub followers" />
-</p>
-
 > [!NOTE]
 > Currently developing for **[Selfbot](https://selfbot.gg)**
