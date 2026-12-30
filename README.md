@@ -18,23 +18,6 @@
   <a href="https://discord.com/users/1471142660780593192"><img src="https://img.shields.io/badge/discord-profile-0b0c14?style=for-the-badge&amp;logo=discord&amp;logoColor=d9b382" alt="Discord" /></a>
 </p>
 
-<h3 align="center">⚡ Stack</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0b0c14?style=for-the-badge&amp;logo=typescript&amp;logoColor=d9b382" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-0b0c14?style=for-the-badge&amp;logo=javascript&amp;logoColor=d9b382" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-0b0c14?style=for-the-badge&amp;logo=python&amp;logoColor=d9b382" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-0b0c14?style=for-the-badge&amp;logo=openjdk&amp;logoColor=d9b382" alt="Java" />
-  <img src="https://img.shields.io/badge/React-0b0c14?style=for-the-badge&amp;logo=react&amp;logoColor=d9b382" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-0b0c14?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=d9b382" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-0b0c14?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=d9b382" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Discord%20API-0b0c14?style=for-the-badge&amp;logo=discord&amp;logoColor=d9b382" alt="Discord API" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0b0c14?style=for-the-badge&amp;logo=postgresql&amp;logoColor=d9b382" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-0b0c14?style=for-the-badge&amp;logo=docker&amp;logoColor=d9b382" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-0b0c14?style=for-the-badge&amp;logo=git&amp;logoColor=d9b382" alt="Git" />
-  <img src="https://img.shields.io/badge/Figma-0b0c14?style=for-the-badge&amp;logo=figma&amp;logoColor=d9b382" alt="Figma" />
-</p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=bewafa&amp;label=profile%20views&amp;color=0b0c14&amp;style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/bewafa?label=followers&amp;style=for-the-badge&amp;color=0b0c14" alt="GitHub followers" />
