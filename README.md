@@ -4,7 +4,6 @@
 I code and design, sometimes it even works<br>
 Started my coding journey at 13 years old<br>
 Fully self-taught, coding daily since 2023<br>
-Currently building **[Selfbot](https://selfbot.gg)**
 
 <br clear="all">
 
