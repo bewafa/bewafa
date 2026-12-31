@@ -1,10 +1,13 @@
+<img src="https://card.deleted.systems/cards/discord?jwt=AQEJKBDAnXSMahQdrq68ACgBSAc.V7_280nYeDDbvEPf" alt="discord presence" />
+
 **↖ live from [deleted.systems](https://deleted.systems)**<br>
 I code and design, sometimes it even works<br>
 Started my coding journey at 13 years old<br>
 Fully self-taught, coding daily since 2023<br>
-Currently building **[Selfbot](https://selfbot.gg)**
 
-<div align="left" class="head-me" style="display: flex; flex-flow: column wrap; margin-top: 12px;">
+<br clear="all">
+
+<div align="left" class="head-me" style="display: flex; flex-flow: column wrap; margin-top: 8px;">
   <a href="https://selfbot.gg"><img src="https://img.shields.io/badge/selfbot.gg-0b0c14?style=flat-square&amp;logo=discord&amp;logoColor=d9b382" alt="selfbot.gg"></a>
   <a href="https://deleted.systems"><img src="https://img.shields.io/badge/deleted.systems-0b0c14?style=flat-square&amp;logo=vercel&amp;logoColor=d9b382" alt="deleted.systems"></a>
   <a href="https://github.com/bewafa"><img src="https://img.shields.io/badge/bewafa-0b0c14?style=flat-square&amp;logo=github&amp;logoColor=d9b382" alt="github"></a>
