@@ -1,5 +1,4 @@
-<img align="right" width="440" src="https://card.deleted.systems/cards/profile?jwt=AQMJKBDAnXSMahQ.pXsgjMXId_Uw0BOU&amp;v=3" alt="navu on Discord — live listening and lyrics">
-<img align="left" width="360" src="https://card.deleted.systems/cards/spotify?jwt=AQQ.7z7paxw1iQALRYub&amp;v=3" alt="navu listening now">
+<img src="https://card.deleted.systems/cards/discord?jwt=AQEJKBDAnXSMahQdrq68ACgBSAc.V7_280nYeDDbvEPf" alt="discord presence" />
 
 **↖ live from [deleted.systems](https://deleted.systems)**<br>
 I code and design, sometimes it even works<br>
