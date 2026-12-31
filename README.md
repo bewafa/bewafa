@@ -1,4 +1,4 @@
-<img align="right" width="450" src="https://card.deleted.systems/cards/profile?jwt=AQMJKBDAnXSMahQ.pXsgjMXId_Uw0BOU&amp;v=3" alt="navu on Discord — live listening and lyrics">
+<img align="right" width="440" src="https://card.deleted.systems/cards/profile?jwt=AQMJKBDAnXSMahQ.pXsgjMXId_Uw0BOU&amp;v=3" alt="navu on Discord — live listening and lyrics">
 <img align="left" width="360" src="https://card.deleted.systems/cards/spotify?jwt=AQQ.7z7paxw1iQALRYub&amp;v=3" alt="navu listening now">
 
 **↖ live from [deleted.systems](https://deleted.systems)**<br>
@@ -9,7 +9,7 @@ Currently building **[Selfbot](https://selfbot.gg)**
 
 <br clear="all">
 
-<div align="left" class="head-me" style="display: flex; flex-flow: column wrap;">
+<div align="left" class="head-me" style="display: flex; flex-flow: column wrap; margin-top: 8px;">
   <a href="https://selfbot.gg"><img src="https://img.shields.io/badge/selfbot.gg-0b0c14?style=flat-square&amp;logo=discord&amp;logoColor=d9b382" alt="selfbot.gg"></a>
   <a href="https://deleted.systems"><img src="https://img.shields.io/badge/deleted.systems-0b0c14?style=flat-square&amp;logo=vercel&amp;logoColor=d9b382" alt="deleted.systems"></a>
   <a href="https://github.com/bewafa"><img src="https://img.shields.io/badge/bewafa-0b0c14?style=flat-square&amp;logo=github&amp;logoColor=d9b382" alt="github"></a>
