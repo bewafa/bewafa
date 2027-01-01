@@ -18,7 +18,7 @@ Fully self-taught, coding daily since 2023<br>
 
 [selfbot.gg](https://selfbot.gg) - Your Discord. Your rules. Set your status, automatic replies, music and more from one clean dashboard.<br>
 [deleted.systems](https://deleted.systems) - My personal portfolio, live listening page and custom cards.<br>
-[Detail](https://discord.gg/pg4G66z4FB) - A bot built in Blood that fetches complete details for any Indian phone number.<br>
+[detail](https://discord.gg/pg4G66z4FB) - A bot built in Blood that fetches complete details for any Indian phone number.<br>
 and more at [repositories](https://github.com/bewafa?tab=repositories)...<br>
 
 > [!NOTE]
